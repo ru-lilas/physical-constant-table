@@ -1,0 +1,27 @@
+\documentclass[a4paper]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{unicode-math}
+\usepackage[separate-uncertainty=true]{siunitx}
+\DeclareSIUnit{\solarmass}{\mathit{M_{\odot}}}
+\DeclareSIUnit{\erg}{erg}
+\usepackage{booktabs}
+
+\begin{document}
+  \begin{table}
+  \centering
+  \begin{tabular}{@{}l c S[table-format=1.8e-2] r@{}}
+    \toprule
+    Name & Symbol & {Value} & Unit \\
+    \midrule
+    Gravitational constant & $G$ & 1.327e26 &
+      \unit{\centi\metre\cubed\per\solarmass\per\second\squared} \\
+    Speed of light in vacuum & $c$ & 3.000e10 &
+      \unit{\centi\metre\per\second} \\
+    Planck constant & $h$ & 4.135e-15 &
+      \unit{\electronvolt\per\hertz} \\
+    Boltzmann constant & $k_{\symup{B}}$ & 8.617e-5 &
+      \unit{\electronvolt\per\K} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\end{document}
