@@ -4,12 +4,15 @@
 \usepackage[separate-uncertainty=true]{siunitx}
 \DeclareSIUnit{\solarmass}{\mathit{M_{\odot}}}
 \DeclareSIUnit{\erg}{erg}
+\NewDocumentCommand\matom{}{
+  \ensuremath{m_{\symup{u}}}
+}
 \usepackage{booktabs}
 
 \begin{document}
   \begin{table}
   \centering
-  \begin{tabular}{@{}l c S[table-format=1.8e-2] r@{}}
+  \begin{tabular}{@{}l c S[table-format=3.8e-2] r@{}}
     \toprule
     Name & Symbol & {Value} & Unit \\
     \midrule
@@ -21,6 +24,8 @@
       \unit{\electronvolt\per\hertz} \\
     Boltzmann constant & $k_{\symup{B}}$ & 8.617e-5 &
       \unit{\electronvolt\per\K} \\
+    Atomic mass unit & $\matom$ & 931.4 &
+      \unit{\mega\electronvolt} \\
     \bottomrule
   \end{tabular}
 \end{table}
