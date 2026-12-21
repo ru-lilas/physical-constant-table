@@ -4,8 +4,12 @@
 \usepackage[separate-uncertainty=true]{siunitx}
 \DeclareSIUnit{\solarmass}{\mathit{M_{\odot}}}
 \DeclareSIUnit{\erg}{erg}
+\DeclareMathOperator{\ele}{\symup{e}}
 \NewDocumentCommand\matom{}{
   \ensuremath{m_{\symup{u}}}
+}
+\NewDocumentCommand\mele{}{
+  \ensuremath{m_{\ele}}
 }
 \usepackage{booktabs}
 
@@ -25,6 +29,8 @@
     Boltzmann constant & $k_{\symup{B}}$ & 8.617e-5 &
       \unit{\electronvolt\per\K} \\
     Atomic mass unit & $\matom$ & 931.4 &
+      \unit{\mega\electronvolt} \\
+    Electron mass & $\mele$ & 0.510 &
       \unit{\mega\electronvolt} \\
     \bottomrule
   \end{tabular}
