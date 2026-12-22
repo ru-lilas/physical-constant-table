@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.6)  22 DEC 2026 11:36
+This is LuaHBTeX, Version 1.24.0 (TeX Live 2026)  (format=lualatex 2026.3.6)  22 DEC 2026 11:38
  restricted system commands enabled.
  file:line:error style messages enabled.
 **constant_table.tex
@@ -772,16 +772,16 @@ Here is how much of LuaTeX's memory you used:
  501 words of node memory still in use:
    6 hlist, 2 vlist, 2 rule, 2 glue, 4 kern, 1 glyph, 7 attribute, 54 glue_spec,
  7 attribute_list, 2 write nodes
-   avail lists: 2:417,3:14,4:12,5:88,6:2,7:1235,8:13,9:274,11:26
+   avail lists: 2:461,3:14,4:12,5:98,6:2,7:1391,8:13,9:302,11:32
  35758 multiletter control sequences out of 65536+600000
- 42 fonts using 11306967 bytes
+ 42 fonts using 11307127 bytes
  90i,13n,95p,295b,736s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2026/texmf-dist/fonts/opentype/public/lm/lmroman10-italic.ot
 f></usr/local/texlive/2026/texmf-dist/fonts/opentype/public/lm-math/latinmodern-
 math.otf></usr/local/texlive/2026/texmf-dist/fonts/opentype/public/lm-math/latin
 modern-math.otf></usr/local/texlive/2026/texmf-dist/fonts/opentype/public/lm/lmr
 oman10-regular.otf>
-Output written on constant_table.pdf (1 page, 14789 bytes).
+Output written on constant_table.pdf (1 page, 15059 bytes).
 
 PDF statistics: 36 PDF objects out of 1000 (max. 8388607)
  20 compressed objects within 1 object stream
