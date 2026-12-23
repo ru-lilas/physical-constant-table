@@ -9,6 +9,9 @@
 \NewDocumentCommand\matom{}{
   \ensuremath{m_{\symup{u}}}
 }
+\NewDocumentCommand\sigmaT{}{
+  \ensuremath{\sigma_{\symup{T}}}
+}
 \NewDocumentCommand\mele{}{
   \ensuremath{m_{\ele}}
 }
@@ -17,7 +20,7 @@
 \begin{document}
   \begin{table}
   \centering
-  \begin{tabular}{@{}l c S[table-format=3.8e-2] r@{}}
+  \begin{tabular}{@{}l c S[table-format=3.4e-2] r@{}}
     \toprule
     Name & Symbol & {Value} & Unit \\
     \midrule
@@ -37,6 +40,8 @@
       \unit{\erg\tothe{1/2}\cm\tothe{1/2}} \\
     Classical electron charge & $r_{\ele}$ & 2.818 &
       \unit{\femto\m} \\
+    Thomson cross-section & $\sigmaT$ & 66.5 &
+      \unit{\barn} \\
     \bottomrule
   \end{tabular}
 \end{table}
