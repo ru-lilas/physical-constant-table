@@ -4,6 +4,7 @@
 \usepackage[separate-uncertainty=true]{siunitx}
 \DeclareSIUnit{\solarmass}{\mathit{M_{\odot}}}
 \DeclareSIUnit{\erg}{erg}
+\DeclareSIUnit{\Gauss}{G}
 \DeclareMathOperator{\ele}{\symup{e}}
 \NewDocumentCommand\matom{}{
   \ensuremath{m_{\symup{u}}}
@@ -36,6 +37,17 @@
       \unit{\erg\tothe{1/2}\cm\tothe{1/2}} \\
     Classical electron charge & $r_{\ele}$ & 2.818 &
       \unit{\femto\m} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+\begin{table}
+  \centering
+  \begin{tabular}{@{}l c S[table-format=2.1] r@{}}
+    \toprule
+    Name & Symbol & {Value} & Unit \\
+    \midrule
+    Electron cycrotron frequency per Gauss & $\nu_{\mathrm{cyc}}$ & 2.8 &
+      \unit{\mega\Hz\per\Gauss} \\
     \bottomrule
   \end{tabular}
 \end{table}
